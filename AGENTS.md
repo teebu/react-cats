@@ -1,15 +1,16 @@
 # Agent Instructions
 
-This project uses **bd** (beads) for issue tracking. Run `bd onboard` to get started.
+This project uses **bd** (Beads) for issue tracking. Run `bd prime` for workflow context; use `bd onboard` to view setup guidance.
 
 ## Quick Reference
 
 ```bash
 bd ready              # Find available work
+bd create "Title" --type task --priority 2
 bd show <id>          # View issue details
-bd update <id> --status in_progress  # Claim work
-bd close <id>         # Complete work
-bd sync               # Sync with git
+bd update <id> --claim  # Claim work
+bd close <id>          # Complete work
+bd sync                # Synchronize with a configured Dolt remote
 ```
 
 ## Landing the Plane (Session Completion)

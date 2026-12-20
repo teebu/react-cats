@@ -1,0 +1,2 @@
+import{t as e}from"./index-CworHmN-.js";import{t}from"./vendor-D7k5dv21.js";var n=t(),r=({catId:t,catUrl:r,width:i,height:a})=>{let{isFavorite:o,addFavorite:s,removeFavorite:c}=e(),l=o(t);return n.jsx(`button`,{className:`favorite-button ${l?`favorite-active`:``}`,onClick:e=>{e.preventDefault(),e.stopPropagation(),l?c(t):s({id:t,url:r,width:i,height:a})},"aria-label":l?`Remove from favorites`:`Add to favorites`,title:l?`Remove from favorites`:`Add to favorites`,children:l?`❤️`:`🤍`})};export{r as t};
+//# sourceMappingURL=FavoriteButton-9xlpXx_f.js.map

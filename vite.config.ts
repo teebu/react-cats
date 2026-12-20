@@ -21,11 +21,19 @@ export default defineConfig({
   build: {
     outDir: 'build',
     sourcemap: true,
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom', 'react-router-dom'],
-          lodash: ['lodash'],
+        codeSplitting: {
+          groups: [
+            {
+              name: 'vendor',
+              test: /node_modules[\\/](?:react|react-dom|react-router-dom)(?:[\\/]|$)/,
+            },
+            {
+              name: 'lodash',
+              test: /node_modules[\\/]lodash(?:[\\/]|$)/,
+            },
+          ],
         },
       },
     },

@@ -42,9 +42,9 @@
   "homepage": ".",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@types/lodash": "^4.17.23",
-    "@types/node": "^25.2.1",
+    "@types/node": "^26.0.0",
     "@types/react": "^19.2.13",
     "@typescript-eslint/eslint-plugin": "^8.54.0",
     "@typescript-eslint/parser": "^8.54.0",
@@ -58,7 +58,7 @@
     "jsdom": "^28.0.0",
     "prettier": "^3.8.1",
     "rollup-plugin-visualizer": "^6.0.5",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.0",
     "vite": "^7.3.1",
     "vitest": "^4.0.18"
   }

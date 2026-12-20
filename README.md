@@ -79,7 +79,7 @@
 ### Prerequisites
 
 - **Node.js 22+** (recommended for optimal compatibility)
-- **npm** or **yarn**
+- **npm** (preferred)
 
 ### Installation
 
